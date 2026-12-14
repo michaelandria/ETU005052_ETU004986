@@ -31,7 +31,7 @@
 |---|---|
 | 0. Préparation | 5 / 6 |
 | 1. Conception de la base | 3 / 8 |
-| 2. Jeu de données de test | / 6 |
+| 2. Jeu de données de test | 6 / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
@@ -71,12 +71,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [x] | Script `insert_data.sql` créé |Michael| Fait |Depot enregistrer |
+| [x] | Au moins 4 motos et 4 livreurs | Michael| Fait | Depot enregistrer|
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | FETRA| Fait| Depot enregistrer|
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | FETRA| Fait | Depot enregistrer|
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | FETRA| Fait | Depot enregistrer|
+| [x] | Pannes insérées, dont une qui chevauche deux mois | Michael| Fait | Depot enregistrer|
 
 ## 3. Saisie des tournées
 
