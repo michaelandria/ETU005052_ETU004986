@@ -30,7 +30,7 @@
 | Partie | Progression (cases cochées / total) |
 |---|---|
 | 0. Préparation | 5 / 6 |
-| 1. Conception de la base | 1 / 8 |
+| 1. Conception de la base | 2 / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -61,7 +61,7 @@
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |FETRA |Fait |Depot enregistrer |
 | [x] | Table des pannes de moto (date de début, date de fin) | Michael| Fait | Depot enregistrer|
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
