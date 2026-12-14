@@ -29,7 +29,7 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | 1 / 6 |
+| 0. Préparation | 2 / 6 |
 | 1. Conception de la base | / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
@@ -46,7 +46,7 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Dépôt Git créé et partagé avec l'enseignant | Michael | Fait | Depot public|
-| [] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Michael/ FETRA | Fait | Depot enregistrer|
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
