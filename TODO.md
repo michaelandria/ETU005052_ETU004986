@@ -29,7 +29,7 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | 4 / 6 |
+| 0. Préparation | 5 / 6 |
 | 1. Conception de la base | / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
@@ -50,7 +50,7 @@
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | FETRA | Fait | Depot enregistrer |
 | [ ] | Connexion à la base configurée et testée | FETRA | En cours | Depot en cours enregistrer |
 | [x] | Répartition des tâches entre les deux membres du binôme | Michael| Fait | Depot enregistrer |
-| [ ] | Lecture complète du sujet et liste des questions au besoin |  | À faire | |
+| [x] | Lecture complète du sujet et liste des questions au besoin | Michael/FETRA | Fait | Depot enregistrer |
 
 ## 1. Conception de la base de données
 
