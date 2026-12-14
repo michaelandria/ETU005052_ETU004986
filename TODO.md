@@ -30,7 +30,7 @@
 | Partie | Progression (cases cochées / total) |
 |---|---|
 | 0. Préparation | 5 / 6 |
-| 1. Conception de la base | / 8 |
+| 1. Conception de la base | 1 / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -48,7 +48,7 @@
 | [x] | Dépôt Git créé et partagé avec l'enseignant | Michael | Fait | Depot public|
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Michael/ FETRA | Fait | Depot enregistrer |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | FETRA | Fait | Depot enregistrer |
-| [ ] | Connexion à la base configurée et testée | FETRA | En cours | Depot en cours enregistrer |
+| [] | Connexion à la base configurée et testée | FETRA | En cours | Depot en cours enregistrer |
 | [x] | Répartition des tâches entre les deux membres du binôme | Michael| Fait | Depot enregistrer |
 | [x] | Lecture complète du sujet et liste des questions au besoin | Michael/FETRA | Fait | Depot enregistrer |
 
@@ -62,7 +62,7 @@
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
+| [x] | Table des pannes de moto (date de début, date de fin) | Michael| Fait | Depot enregistrer|
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
