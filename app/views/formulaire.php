@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de saisi</title>
+</head>
+<body>
+    <h1>Formulaire de saisi : </h1>
+    <form action="">
+        <p>Date et heure de debut : <input type="datetime-local" name="debut"></p>
+    </form>
+</body>
+</html>

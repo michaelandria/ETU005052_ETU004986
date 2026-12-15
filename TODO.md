@@ -32,7 +32,7 @@
 | 0. Préparation | 5 / 6 |
 | 1. Conception de la base | 3 / 8 |
 | 2. Jeu de données de test | 6 / 6 |
-| 3. Saisie des tournées | / 5 |
+| 3. Saisie des tournées | 1 / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
 | 6. Salaire des livreurs | / 7 |
@@ -82,7 +82,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
+| [x] | Formulaire de saisie : date et heure de début | Michael |Fait |Depot enregistrer |
 | [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
 | [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
 | [ ] | Formulaire de saisie : montant du carburant | | À faire | |

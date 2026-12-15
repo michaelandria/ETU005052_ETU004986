@@ -15,6 +15,11 @@ $router->group('', function(Router $router) use ($app) {
 		$app->render('welcome', [ 'message' => 'tonga index' ]);
 	});
 
+	$router->get('/formulaire', function() use ($app) {
+		$app->render('formulaire', [ 'message' => 'tonga formulaire' ]);
+	});
+
+
 	// $router->get('/hello-world/@name', function($name) {
 	// 	echo '<h1>Hello world! Oh hey '.$name.'!</h1>';
 	// });
