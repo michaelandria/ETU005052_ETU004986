@@ -10,6 +10,7 @@
     <form action="">
         <p>Date et heure de debut : <input type="datetime-local" name="debut"></p>
         <p>Date et heure de fin : <input type="datetime-local" name="fin"></p>
+        <p>Montant de la recette : <input type="number" name="mrecette"></p>
     </form>
 </body>
 </html>
