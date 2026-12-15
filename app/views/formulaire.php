@@ -9,6 +9,7 @@
     <h1>Formulaire de saisi : </h1>
     <form action="">
         <p>Date et heure de debut : <input type="datetime-local" name="debut"></p>
+        <p>Date et heure de fin : <input type="datetime-local" name="fin"></p>
     </form>
 </body>
 </html>
